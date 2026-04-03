@@ -9,7 +9,7 @@ public class Pelicula {
     private boolean disponible;
     
     
-    Pelicula(String titulo_, String genero_, int duracion_, double precio_){//parametros, es como un delivery y lo igualo porque es donde se van a guardar esos datos, osea en el atributo
+    Pelicula(String titulo_, String genero_, int duracion_, double precio_){//parametros, es como un delivery y lo igualo porque es donde se van a guardar esos datos, atributo
         titulo=titulo_;
         genero=genero_;
         duracion=duracion_;
@@ -50,7 +50,7 @@ public class Pelicula {
     }
     
     
-    public String getTitulo() { return titulo; }// porque los atributos son privados,cuando los llamamos en el main directamente ponemos este atributo 
+    public String getTitulo() { return titulo; }// porque los atributos son privados,cuando los llamamos en el main directamente lo llamamos con esto 
     public String getGenero() { return genero; }
     public int getDuracion() { return duracion; }
     public double getPrecio() { return precio; }

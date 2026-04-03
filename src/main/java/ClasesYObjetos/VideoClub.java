@@ -45,7 +45,7 @@ public class VideoClub {
                 encontrada=true;
             }
         }
-        if(!encontrada){//Si no se encontro, es decir, si encontrada es false
+        if(!encontrada){//si no se encontro, es decir, si encontrada es false
             System.out.println("No se encontro ninguna película con ese título:(");
         }
         
